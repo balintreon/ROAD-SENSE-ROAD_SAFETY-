@@ -1,0 +1,32 @@
+{
+  "name": "road-sense-backend",
+  "version": "1.0.0",
+  "description": "Road Sense – Smart Road Damage Detection and Reporting System (API + Socket.IO)",
+  "main": "src/server.js",
+  "private": true,
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test:integration": "node scripts/integrationTest.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "simulate": "node scripts/simulate.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "express-validator": "^7.2.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.1",
+    "morgan": "^1.10.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
