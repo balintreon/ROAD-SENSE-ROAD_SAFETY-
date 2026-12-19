@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-cream font-sans text-charcoal; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-cream; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-sand/70 bg-cream-50 shadow-card; }
+  .card-pad { @apply p-5 sm:p-6; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-burgundy text-cream-50 hover:bg-burgundy-700 active:bg-burgundy-800; }
+  .btn-secondary { @apply btn border border-burgundy/25 bg-cream-50 text-burgundy hover:border-burgundy/50 hover:bg-cream-100; }
+  .btn-ghost { @apply btn text-charcoal-500 hover:bg-sand/40; }
+  .input { @apply w-full rounded-xl border border-sand bg-white/70 px-3.5 py-2.5 text-sm text-charcoal placeholder:text-charcoal-400/70 focus:border-burgundy/50 focus:outline-none focus:ring-2 focus:ring-burgundy/15; }
+  .label { @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-charcoal-400; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-700; }
+  .mono { @apply font-mono tabular-nums; }
+  .section-title { @apply font-display text-xl font-semibold text-charcoal; }
+}
+
+/* Recharts tweaks */
+.recharts-cartesian-axis-tick-value { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #6B605B; }
+.recharts-legend-item-text { color: #4A403C !important; font-size: 12px; }
+.recharts-tooltip-wrapper { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
