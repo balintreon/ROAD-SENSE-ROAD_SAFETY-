@@ -1,8 +1,8 @@
 <img width="1600" height="1204" alt="PHOTO-2026-12-20-16-29-57" src="https://github.com/user-attachments/assets/74656d4d-8695-4b51-8685-6ea350d9c260" />
 <img width="1111" height="679" alt="PHOTO-2026-12-20-16-32-49" src="https://github.com/user-attachments/assets/318280e3-a07d-4da9-a7e2-49c757026eae" />
 <img width="1294" height="888" alt="PHOTO-2026-12-20-16-38-19" src="https://github.com/user-attachments/assets/00af2e88-707d-49f7-a6bd-4a20b6b63130" />
-# 🚗 ROAD SENSE
-### Smart Road Damage Detection and Reporting System
+🚗 ROAD SENSE
+Smart Road Damage Detection and Reporting System
 
 **Detect. Report. Improve.**
 
@@ -14,7 +14,7 @@ The goal is to make road condition monitoring more accessible, cost-effective, a
 
 ---
 
-## 📌 Table of Contents
+📌 Table of Contents
 
 - [Problem Statement](#-problem-statement)
 - [Our Solution](#-our-solution)
@@ -31,7 +31,7 @@ The goal is to make road condition monitoring more accessible, cost-effective, a
 
 ---
 
-## 🚧 Problem Statement
+🚧 Problem Statement
 
 Poor road conditions, particularly potholes and uneven surfaces, pose significant challenges to road safety and transportation efficiency.
 
@@ -47,7 +47,7 @@ Some of the major challenges include:
 
 There is a need for an intelligent, automated, and scalable solution capable of detecting road abnormalities while vehicles travel through different locations.
 
-## 💡 Our Solution
+ 💡 Our Solution
 
 Road Sense introduces an IoT-based road damage detection and reporting system that uses sensors installed inside a vehicle to monitor road surface disturbances.
 
@@ -59,7 +59,7 @@ Detected events are transmitted to a backend server, where classification and da
 
 ---
 
-## ⚙️ How It Works
+ ⚙️ How It Works
 
 The Road Sense system follows a connected workflow:
 
