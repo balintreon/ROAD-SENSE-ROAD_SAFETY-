@@ -1,3 +1,6 @@
+<img width="1600" height="1204" alt="PHOTO-2026-12-20-16-29-57" src="https://github.com/user-attachments/assets/74656d4d-8695-4b51-8685-6ea350d9c260" />
+<img width="1111" height="679" alt="PHOTO-2026-12-20-16-32-49" src="https://github.com/user-attachments/assets/318280e3-a07d-4da9-a7e2-49c757026eae" />
+<img width="1294" height="888" alt="PHOTO-2026-12-20-16-38-19" src="https://github.com/user-attachments/assets/00af2e88-707d-49f7-a6bd-4a20b6b63130" />
 # 🚗 ROAD SENSE
 ### Smart Road Damage Detection and Reporting System
 
